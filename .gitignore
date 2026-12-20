@@ -1,0 +1,30 @@
+#Python
+__pycache__/
+*.pyc
+*.pyo
+*.nbc
+*.nbi
+
+#Виртуальное окружение
+.venv/
+venv/
+.env
+
+#Исходные данные
+data/raw/
+*.zst
+results/*
+!results/.gitkeep
+figures/
+
+#Настройки редакторов
+.vscode/
+.idea/
+
+#Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#Архивы
+*.zip

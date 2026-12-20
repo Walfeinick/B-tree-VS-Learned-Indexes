@@ -1,0 +1,21 @@
+{
+  "dataset": "wiki_ts",
+  "source": "https://doi.org/10.7910/DVN/JGVF9A/SVN8PI",
+  "population": 200000000,
+  "size": 100000,
+  "dtype": "uint64",
+  "min": 980575411,
+  "max": 1216238155,
+  "unique": 99934,
+  "duplicates": 66,
+  "seed": 42,
+  "query_seed": 43,
+  "numpy": "2.2.6",
+  "queries_per_series": 100000,
+  "sampling": "Uniform positions without replacement; hits uniform over rows; misses uniform over nonempty internal gaps, then uniform within gap.",
+  "sha256": {
+    "hits.npy": "1eb7586cc1db6fae45b4bc7e474d948d2aa7fb8b5a2365e9e724614d42f15d2c",
+    "keys.npy": "30f80ae101ddc4f796ace3f612022ba05acd2760bbe8092e62f19a670adb3597",
+    "misses.npy": "38209700cc4b72b61ad7f23e7f2efce531dcb70f176157dc43298a5613dfbd2c"
+  }
+}

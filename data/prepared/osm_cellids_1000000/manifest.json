@@ -1,0 +1,21 @@
+{
+  "dataset": "osm_cellids",
+  "source": "https://doi.org/10.7910/DVN/JGVF9A/8FX9BV",
+  "population": 200000000,
+  "size": 1000000,
+  "dtype": "uint64",
+  "min": 42256687446180815,
+  "max": 13727486950926199451,
+  "unique": 1000000,
+  "duplicates": 0,
+  "seed": 42,
+  "query_seed": 43,
+  "numpy": "2.2.6",
+  "queries_per_series": 100000,
+  "sampling": "Uniform positions without replacement; hits uniform over rows; misses uniform over nonempty internal gaps, then uniform within gap.",
+  "sha256": {
+    "hits.npy": "7df446a999116ebecc5ce65ad8eb87b69a90d385d414465e0fd93ff16250532b",
+    "keys.npy": "65f1e80aea778972b81535ad8d60057e24a63727b56908cb437b1d2e2bfa3098",
+    "misses.npy": "9716ecf6bc41703f07fbf4076bb3a6eae7167b7d18d1359350ca0883b5179712"
+  }
+}
